@@ -127,3 +127,4 @@ Night 125 — 20 rows unwoven. Suitors still waiting.
 Night 126 — 66 rows unwoven. Suitors still waiting.
 Night 127 — 240 rows unwoven. Suitors still waiting.
 Night 129 — 322 rows unwoven. Suitors still waiting.
+Night 130 — 280 rows unwoven. Suitors still waiting.
