@@ -134,3 +134,4 @@ Night 133 — 63 rows unwoven. Suitors still waiting.
 Night 134 — 92 rows unwoven. Suitors still waiting.
 Night 136 — 154 rows unwoven. Suitors still waiting.
 Night 137 — 216 rows unwoven. Suitors still waiting.
+Night 138 — 147 rows unwoven. Suitors still waiting.
