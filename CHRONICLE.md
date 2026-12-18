@@ -140,3 +140,4 @@ Night 140 — 160 rows unwoven. Suitors still waiting.
 Night 141 — 264 rows unwoven. Suitors still waiting.
 Night 142 — 96 rows unwoven. Suitors still waiting.
 Night 143 — 21 rows unwoven. Suitors still waiting.
+Night 144 — 23 rows unwoven. Suitors still waiting.
