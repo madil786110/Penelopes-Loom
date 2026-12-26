@@ -148,3 +148,4 @@ Night 148 — 21 rows unwoven. Suitors still waiting.
 Night 149 — 23 rows unwoven. Suitors still waiting.
 Night 150 — 20 rows unwoven. Suitors still waiting.
 Night 151 — 22 rows unwoven. Suitors still waiting.
+Night 152 — 24 rows unwoven. Suitors still waiting.
